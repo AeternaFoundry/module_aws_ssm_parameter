@@ -53,7 +53,7 @@ EOT
         v.data_type == null || (contains(["aws:ec2:image", "aws:ssm:integration", "text"], v.data_type))
       )
     ])
-    error_message = "must be one of: aws:ec2:image, aws:ssm:integration, text"
+    error_message = "must be one of: \"aws:ec2:image\", \"aws:ssm:integration\", \"text\""
   }
   # Note: 4 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
